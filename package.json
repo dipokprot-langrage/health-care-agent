@@ -1,0 +1,21 @@
+{
+  "name": "health-care-agent",
+  "version": "1.0.0",
+  "description": "AI Health Assistant - Symptom checker, medicine guide, first aid, doctor recommendations, health tracking, and mental health support",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "health",
+    "ai",
+    "medical",
+    "symptom-checker",
+    "first-aid",
+    "mental-health"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
